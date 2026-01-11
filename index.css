@@ -1,0 +1,16 @@
+body{
+    display: flex; justify-content: center; 
+}
+
+#container{
+    border: 2px solid black; height: 750px; width: 400px; border-radius: 10px; 
+}
+#display{
+    height: 50px; width: 80%; margin: 40px; border: 1px solid black; font-size: 20px;
+}
+#key-container{
+    height: 0px; width: 80%; border: 1px solid black; margin-left: 40px; display: flex; flex-wrap:wrap;
+}
+.key{
+    height: 60px; width: 60px; margin: 20px; border-radius: 30px; cursor: pointer; font-size: 20px;
+}
